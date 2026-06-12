@@ -45,11 +45,11 @@ assets/
 ## Equipe
 
 - Bruna Vitória Silva Santos — Produção & Documentação
-- Danielle Monteiro Tiyoda — Produção & Branding
+- Danielle Monteiro Tiyoda — Produção & Site
 - Felipe de Almeida Batista — Eletrônica & Sistemas
 - Mariana Araujo Welsh da Silva — Branding & Identidade Visual
 - Rodrigo Marques Ferreira Viggiano — Eletrônica & Dashboard
-- Vinicius Dlucca Corrêa Garcia Roque — Documentação & Site
+- Vinicius Dlucca Corrêa Garcia Roque — Documentação & Branding
 
 ## Como executar localmente
 
