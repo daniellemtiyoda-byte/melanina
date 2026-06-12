@@ -1,6 +1,6 @@
 # Melanina — Cerveja Artesanal
 
-Site do **Projeto Melanina**, desenvolvido como laboratório prático na disciplina de Engenharia de Produção do SENAC. O projeto une o desenvolvimento de uma cerveja artesanal — receita, processo produtivo, branding e análise mercadológica — a um **sistema eletrônico automatizado** de monitoramento e controle de temperatura de fermentação.
+Site do **Projeto Melanina**, desenvolvido como laboratório prático no curso de Engenharia de Produção do SENAC. O projeto une o desenvolvimento de uma cerveja artesanal — receita, processo produtivo, branding e análise mercadológica — a um **sistema eletrônico automatizado** de monitoramento e controle de temperatura de fermentação.
 
 🔗 **Site publicado:** https://daniellemtiyoda-byte.github.io/melanina/
 
@@ -45,11 +45,11 @@ assets/
 ## Equipe
 
 - Bruna Vitória Silva Santos — Produção & Documentação
-- Danielle Monteiro Tiyoda — Produção & Branding
+- Danielle Monteiro Tiyoda — Produção & Site
 - Felipe de Almeida Batista — Eletrônica & Sistemas
 - Mariana Araujo Welsh da Silva — Branding & Identidade Visual
 - Rodrigo Marques Ferreira Viggiano — Eletrônica & Dashboard
-- Vinicius Dlucca Corrêa Garcia Roque — Documentação & Site
+- Vinicius Dlucca Corrêa Garcia Roque — Documentação & Branding
 
 ## Como executar localmente
 
